@@ -10,7 +10,7 @@ Google Groups に参加することで、Google Cloud Platform プロジェク�
 ![](https://github.com/WomenWhoGoTokyo/codelab/blob/master/images/join-google-groups-002.png)
 
 #### 3. 参加しているイベント名を記載し[このグループへの参加を申し込む] ボタンを押下する。
-<img src="https://github.com/WomenWhoGoTokyo/codelab/blob/master/images/join-google-groups-003.png?raw=true" width="50%">
+<img src="https://github.com/WomenWhoGoTokyo/codelab/blob/master/images/join-google-groups-003.png?raw=true" width="70%">
 
 #### 4. 管理者の追加が完了するまでお待ちください
 ![](https://github.com/WomenWhoGoTokyo/codelab/blob/master/images/join-google-groups-004.png)
