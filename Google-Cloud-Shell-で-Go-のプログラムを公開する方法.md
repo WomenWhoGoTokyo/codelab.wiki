@@ -19,6 +19,8 @@ Google Cloud Console にアクセスしたときに表示されるダッシュ�
 Google  App Engine 上では複数のサービスで構成することができ、さらにそのサービス内では複数のバージョンを公開することができます。
 バージョンには、アルファベット小文字・数字・ハイフンのみが利用可能です。
 
+詳しくは [Google App Engine 上でのマイクルサービスアーキテクチャ](https://cloud.google.com/appengine/docs/standard/java/microservices-on-app-engine?hl=ja) に書いてあります。
+
 ## Google Cloud Functions のプログラムを公開する
 プログラムが配置されているディレクトリでコマンドを実行することで、Google Cloud Functions へのプログラムの公開が行われます。
 
