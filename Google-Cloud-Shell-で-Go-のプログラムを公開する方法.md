@@ -11,6 +11,7 @@ $ gcloud app deploy --version {バージョン} .
 ```
 
 アプリケーションIDとバージョンは、コマンドライン引数で指定します。
+
 詳細なオプションの説明は [gcloud app deploy](https://cloud.google.com/sdk/gcloud/reference/app/deploy) に記載してあります。
 
 ### アプリケーションIDについて
