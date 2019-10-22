@@ -7,7 +7,7 @@ app.yaml が配置されているディレクトリでコマンドを実行す�
 コンソールで Go のプログラムを公開するコマンドを入力します。
 
 ```
-$ goapp deploy --application {アプリケーションID} --version {バージョン} .
+$ gcloud app deploy --application {アプリケーションID} --version {バージョン} .
 ```
 
 アプリケーションIDとバージョンは、コマンドライン引数で指定します。
