@@ -30,7 +30,7 @@ Google  App Engine 上では複数のサービスで構成することができ�
 
 ```
 $ gcloud functions deploy {Cloud Functions 名} \
---runtime go112 \
+--runtime go111 \
 --trigger-http
 ```
 
