@@ -1,7 +1,7 @@
 Google Cloud Shell で Go のプログラムを公開するときは、コンソールを利用します。
 Google App Engine のプログラムと Google Cloud Functions のプログラムの公開方法は異なります。ご注意ください。
 
-## Google App Engine のプログラムを公開する
+## 1. Google App Engine のプログラムを公開する
 app.yaml が配置されているディレクトリでコマンドを実行することで、Google App Engine へのプログラムの公開が行われます。
 
 コンソールで Go のプログラムを公開するコマンドを入力します。
@@ -23,7 +23,7 @@ Google  App Engine 上では複数のサービスで構成することができ�
 
 詳しくは [Google App Engine 上でのマイクルサービスアーキテクチャ](https://cloud.google.com/appengine/docs/standard/java/microservices-on-app-engine?hl=ja) に書いてあります。
 
-## Google Cloud Functions のプログラムを公開する
+## 2. Google Cloud Functions のプログラムを公開する
 プログラムが配置されているディレクトリでコマンドを実行することで、Google Cloud Functions へのプログラムの公開が行われます。
 
 コンソールで Go のプログラムを公開するコマンドを入力します。
